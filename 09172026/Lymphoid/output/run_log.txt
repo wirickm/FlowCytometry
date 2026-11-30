@@ -1,0 +1,16 @@
+SKIPPED 09172026_Lymnphoid_Blood | Ungated Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymnphoid_Blood | Ungated / Beads Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymnphoid_Blood | Ungated / Immune Cells Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymnphoid_Blood | Ungated / Immune Cells / Singlets Freq. of Live Cells | all values N/A
+SKIPPED 09172026LymphoidSpleen | Ungated Freq. of Live Cells | all values N/A
+SKIPPED 09172026LymphoidSpleen | Ungated / Beads Freq. of Live Cells | all values N/A
+SKIPPED 09172026LymphoidSpleen | Ungated / Immune Cells Freq. of Live Cells | all values N/A
+SKIPPED 09172026LymphoidSpleen | Ungated / Immune Cells / Singlets Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymphoid_ILN | Ungated Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymphoid_ILN | Ungated / Beads Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymphoid_ILN | Ungated / Immune Cells Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymphoid_ILN | Ungated / Immune Cells / Singlets Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymphoid_Tumor | Ungated Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymphoid_Tumor | Ungated / Beads Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymphoid_Tumor | Ungated / Immune Cells Freq. of Live Cells | all values N/A
+SKIPPED 09172026_Lymphoid_Tumor | Ungated / Immune Cells / Singlets Freq. of Live Cells | all values N/A
