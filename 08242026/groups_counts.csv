@@ -1,0 +1,33 @@
+mouse_id,seen_in,group,color,order
+1543,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,Control,#5471AB,1
+1542,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,Control,,
+1562,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,Control,,
+1556,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,Control,,
+1554,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,ICI,#161b51,2
+1549,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,ICI,,
+1567,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,ICI,,
+1580,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,ICI,,
+1559,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,DUNP19 Pb-212,#458EF7,3
+1564,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,DUNP19 Pb-212,,
+1557,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,DUNP19 Pb-212,,
+1558,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,DUNP19 Pb-212,,
+1573,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,DUNP19 Pb-212 + ICI,#88B8E7,4
+1577,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,DUNP19 Pb-212 + ICI,,
+1568,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,DUNP19 Pb-212 + ICI,,
+1574,08242026_Lymphoid_Blood; 08242026_Lymphoid_ILN; 08242026_Lymphoid_Spleen; 08242026_Lymphoid_Tumor,DUNP19 Pb-212 + ICI,,
+1570,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,Control,#5471AB,1
+1575,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,Control,,
+1566,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,Control,,
+1578,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,Control,,
+1561,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,ICI,#161b51,2
+1565,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,ICI,,
+1572,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,ICI,,
+1541,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,ICI,,
+1545,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,DUNP19 Pb-212,#458EF7,3
+1569,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,DUNP19 Pb-212,,
+1553,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,DUNP19 Pb-212,,
+1547,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,DUNP19 Pb-212,,
+1552,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,DUNP19 Pb-212 + ICI,#88B8E7,4
+1550,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,DUNP19 Pb-212 + ICI,,
+1544,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,DUNP19 Pb-212 + ICI,,
+1576,Lymphoid_ILN_0831; Lymphoid_Spleen_0831; Lymphoid_Blood_0831; Lymphoid_Tumor_0831,DUNP19 Pb-212 + ICI,,
