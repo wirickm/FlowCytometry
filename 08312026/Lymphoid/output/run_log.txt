@@ -1,0 +1,12 @@
+SKIPPED 08312026_Lymphoid_Blood | Ungated Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_Blood | Ungated / Beads Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_Blood | Ungated / Immune Cells Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_Blood | Ungated / Immune Cells / Singlets Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_ILN | Ungated Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_ILN | Ungated / Beads Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_ILN | Ungated / Immune Cells Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_ILN | Ungated / Immune Cells / Singlets Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_Spleen | Ungated Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_Spleen | Ungated / Beads Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_Spleen | Ungated / Immune Cells Freq. of Live Cells | all values N/A
+SKIPPED 08312026_Lymphoid_Spleen | Ungated / Immune Cells / Singlets Freq. of Live Cells | all values N/A

@@ -1,0 +1,17 @@
+mouse_id,seen_in,group,color,order
+1570,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,Control,,1
+1575,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,Control,,
+1566,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,Control,,
+1578,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,Control,,
+1561,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,ICI,,2
+1565,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,ICI,,
+1572,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,ICI,,
+1541,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,ICI,,
+1545,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,DUNP19 Pb-212,,3
+1569,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,DUNP19 Pb-212,,
+1553,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,DUNP19 Pb-212,,
+1547,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,DUNP19 Pb-212,,
+1552,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,DUNP19 Pb-212 + ICI,,4
+1550,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,DUNP19 Pb-212 + ICI,,
+1544,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,DUNP19 Pb-212 + ICI,,
+1576,08312026_Lymphoid_Blood; 08312026_Lymphoid_ILN; 08312026_Lymphoid_Spleen; 08312026_Lymphoid_Tumor,DUNP19 Pb-212 + ICI,,
